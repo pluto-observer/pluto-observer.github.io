@@ -4,3 +4,6 @@ language: zh-CN
 url: https://pluto-observer.github.io
 permalink: :year/:month/:day/:title/
 theme: solar
+
+skip_render:
+  - admin/**

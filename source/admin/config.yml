@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: pluto-observer/pluto-observer.github.io
+  branch: main
+  auth_methods: [token]
+
+site_url: https://pluto-observer.github.io
+locale: zh-CN
+media_folder: source/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: 文章
+    folder: source/_posts
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: title
+    fields:
+      - { label: 标题, name: title, widget: string }
+      - { label: 发布日期, name: date, widget: datetime, format: "YYYY-MM-DD HH:mm:ss" }
+      - { label: 正文, name: body, widget: markdown }
