@@ -1,4 +1,5 @@
 ---
+english_slug: poseidon-water-group-lawsuit-jury-record
 title: 火星司法档案
 date: 2026-12-29 23:31:00
 ---

@@ -17,7 +17,13 @@ collections:
     extension: md
     format: frontmatter
     identifier_field: title
+    slug: "{{fields.english_slug}}"
     fields:
       - { label: 标题, name: title, widget: string }
+      - label: 英文文件名
+        name: english_slug
+        widget: string
+        hint: 例如 mars-court-records，仅使用小写英文字母、数字和连字符，无需填写 .md
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', '请使用小写英文字母、数字和单个连字符']
       - { label: 发布日期, name: date, widget: datetime, format: "YYYY-MM-DD HH:mm:ss" }
       - { label: 正文, name: body, widget: markdown }
